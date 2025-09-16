@@ -1,6 +1,6 @@
 # Supreme Rocket Maintenance
 
-A professional website for Supreme Rocket Maintenance, specializing in high-value rocket maintenance services.
+A professional responsive website for Supreme Rocket Maintenance, specializing in high-value rocket maintenance services.
 
 ## Project Overview
 
